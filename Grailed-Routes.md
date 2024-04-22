@@ -26,7 +26,7 @@ POST'/user' signup user
 
 Offers
 
-GET '/offer' All offers 
+GET '/offers' All offers 
 
 POST '/offer' adds offer to item offers 
 
@@ -43,5 +43,14 @@ POST'/user/:userId/reviews' post review
 PUT'/user/:userId/reviews/:reviewId" edit your review 
 
 DELETE '/user/:userId/reviews/:reviewId" Delete your review
+
+WISHLIST
+GET'/wishlist/:userID" get user wishlist 
+
+POST '/wishlist' Post a wishlist
+
+DELETE '/wishlist/:userId/:itemId'
+
+PUT '/wishlist/:userId/:itemId'
 
 
