@@ -59,7 +59,12 @@ DELETE '/wishlist/:userId/:itemId'
 PUT '/wishlist/:userId/:itemId'
 
 BONUS
+
 search feature 
 
+CATEGORY:
+GET '/categories': Retrieve all categories.
+GET '/categories/:id Get all items from category
+PUT '/categories/:id': Update an existing category.
 
 
