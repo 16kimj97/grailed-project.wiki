@@ -1,6 +1,5 @@
 CLOTHING
 
-
 GET '/' Homepage, might be all clothing or might be all sections i can enter 
 
 GET'/search' search results for clothes 
