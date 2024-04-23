@@ -62,9 +62,12 @@ BONUS
 
 search feature 
 
-CATEGORY:
+CATEGORY
+
 GET '/categories': Retrieve all categories.
+
 GET '/categories/:id Get all items from category
+
 PUT '/categories/:id': Update an existing category.
 
 
