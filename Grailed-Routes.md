@@ -1,5 +1,6 @@
 CLOTHING
 
+
 GET '/' Homepage, might be all clothing or might be all sections i can enter 
 
 GET'/search' search results for clothes 
@@ -15,6 +16,7 @@ DELETE '/listings/:id' Delete a clothing listing
 
 USER 
 
+
 GET '/user/:username' Retrieves user profile
 
 GET '/user/:userId' gets user details 
@@ -26,6 +28,7 @@ POST'/user' signup user
 
 Offers
 
+
 GET '/offers' All offers 
 
 POST '/offer' adds offer to item offers 
@@ -36,6 +39,7 @@ PUT '/offer/:itemId' change shipping, price offer
 
 
 Seller Reviews
+
 GET '/user/:userId/reviews' get all users reviews
 
 POST'/user/:userId/reviews' post review
@@ -45,6 +49,7 @@ PUT'/user/:userId/reviews/:reviewId" edit your review
 DELETE '/user/:userId/reviews/:reviewId" Delete your review
 
 WISHLIST
+
 GET'/wishlist/:userID" get user wishlist 
 
 POST '/wishlist' Post a wishlist
